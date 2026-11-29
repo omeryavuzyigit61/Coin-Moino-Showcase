@@ -14,43 +14,138 @@
 
 ---
 
-## Live In-App Screenshots (Obsidian Terminal — v3.2.0)
+## Live In-App Screenshots — Android & iOS (v3.2.0)
+
+Every screen is built once with **Compose Multiplatform** and shipped natively on both platforms. Each row shows the same screen on **Android** (left) and **iOS** (right).
+
+<p align="center">
+  <a href="#-live-markets">Live Markets</a> ·
+  <a href="#-detail-terminals--technical-analysis">Detail Terminals</a> ·
+  <a href="#-portfolio--tools">Portfolio & Tools</a> ·
+  <a href="#-alerts--security">Alerts & Security</a>
+</p>
+
+### 📈 Live Markets
 
 <table>
   <tr>
-    <td align="center"><strong>Live Crypto Markets</strong></td>
-    <td align="center"><strong>Borsa (BIST, US, Indices & Gold)</strong></td>
-    <td align="center"><strong>Forex (Inline 30D Sparklines)</strong></td>
+    <th align="left">Screen</th>
+    <th align="center">🤖 Android</th>
+    <th align="center">🍏 iOS</th>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/01_markets.png" width="260" alt="Live Crypto Markets"/></td>
-    <td><img src="docs/screenshots/08_stocks_bist.png" width="260" alt="Borsa BIST and Global Stocks"/></td>
-    <td><img src="docs/screenshots/03_currency_rates.png" width="260" alt="Forex Rates with Inline Sparklines"/></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Crypto Detail (Analysis, RSI & Pivots)</strong></td>
-    <td align="center"><strong>Stock Detail (Ranges, RSI & Pivots)</strong></td>
-    <td align="center"><strong>Forex Detail (Technicals & Cross-Rates)</strong></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/02_coin_detail_chart.png" width="260" alt="Crypto Detail Analysis and Pivots"/></td>
-    <td><img src="docs/screenshots/10_stock_detail.png" width="260" alt="Stock Detail Ranges, Technicals and Pivots"/></td>
-    <td><img src="docs/screenshots/09_currency_detail.png" width="260" alt="Forex Detail Technicals and Cross-Rates"/></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Crypto + BIST Encrypted Portfolio</strong></td>
-    <td align="center"><strong>Unified Crypto + Fiat Converter</strong></td>
-    <td align="center"><strong>Price Alerts & Security (v3.2.0)</strong></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/05_portfolio_analytics.png" width="260" alt="Crypto and BIST Portfolio Analytics"/></td>
-    <td><img src="docs/screenshots/04_unified_converter.png" width="260" alt="Unified Converter"/></td>
-    <td>
-      <img src="docs/screenshots/06_price_alerts.png" width="128" alt="Price Alerts"/>
-      <img src="docs/screenshots/07_settings_security.png" width="128" alt="Coin Moino KMP Security Settings v3.2.0"/>
+    <td width="28%" valign="middle">
+      <strong>Crypto Markets</strong><br/>
+      <sub>Live WebSocket prices, Market Pulse strip, inline sparklines & quote filters (ALL · FAVORITES · USDT · BTC · ETH)</sub>
     </td>
+    <td width="36%" align="center"><img src="docs/screenshots/01_markets.png" width="240" alt="Live Crypto Markets — Android"/></td>
+    <td width="36%" align="center"><img src="docs/screenshots/ios/01_markets.png" width="240" alt="Live Crypto Markets — iOS"/></td>
+  </tr>
+  <tr>
+    <td width="28%" valign="middle">
+      <strong>Stocks — Borsa (BIST & Global)</strong><br/>
+      <sub>BIST 100 / 30 leaders, US equities, global indices & commodities with inline sparklines</sub>
+    </td>
+    <td width="36%" align="center"><img src="docs/screenshots/08_stocks_bist.png" width="240" alt="Borsa BIST and Global Stocks — Android"/></td>
+    <td width="36%" align="center"><img src="docs/screenshots/ios/08_stocks_bist.png" width="240" alt="Borsa BIST and Global Stocks — iOS"/></td>
+  </tr>
+  <tr>
+    <td width="28%" valign="middle">
+      <strong>Forex Rates</strong><br/>
+      <sub>160+ world currencies with inline 30-day trend sparklines and source badges (ECB · ER-API)</sub>
+    </td>
+    <td width="36%" align="center"><img src="docs/screenshots/03_currency_rates.png" width="240" alt="Forex Rates with Inline Sparklines — Android"/></td>
+    <td width="36%" align="center"><img src="docs/screenshots/ios/03_currency_rates.png" width="240" alt="Forex Rates with Inline Sparklines — iOS"/></td>
   </tr>
 </table>
+
+### 🔬 Detail Terminals & Technical Analysis
+
+<table>
+  <tr>
+    <th align="left">Screen</th>
+    <th align="center">🤖 Android</th>
+    <th align="center">🍏 iOS</th>
+  </tr>
+  <tr>
+    <td width="28%" valign="middle">
+      <strong>Crypto Detail</strong><br/>
+      <sub>Encrypted position, 24h range & book pressure, Analysis tab with RSI, EMA, Bollinger & pivots</sub>
+    </td>
+    <td width="36%" align="center"><img src="docs/screenshots/02_coin_detail_chart.png" width="240" alt="Crypto Detail Analysis and Pivots — Android"/></td>
+    <td width="36%" align="center"><img src="docs/screenshots/ios/02_coin_detail_chart.png" width="240" alt="Crypto Detail Analysis and Pivots — iOS"/></td>
+  </tr>
+  <tr>
+    <td width="28%" valign="middle">
+      <strong>Stock Detail</strong><br/>
+      <sub>Day & 52-week range gauges, exchange/session metrics, technical summary & encrypted position</sub>
+    </td>
+    <td width="36%" align="center"><img src="docs/screenshots/10_stock_detail.png" width="240" alt="Stock Detail Ranges, Technicals and Pivots — Android"/></td>
+    <td width="36%" align="center"><img src="docs/screenshots/ios/10_stock_detail.png" width="240" alt="Stock Detail Ranges, Technicals and Pivots — iOS"/></td>
+  </tr>
+  <tr>
+    <td width="28%" valign="middle">
+      <strong>Forex Detail</strong><br/>
+      <sub>Technical summary, support & resistance pivots, live cross-rates & crypto equivalents</sub>
+    </td>
+    <td width="36%" align="center"><img src="docs/screenshots/09_currency_detail.png" width="240" alt="Forex Detail Technicals and Cross-Rates — Android"/></td>
+    <td width="36%" align="center"><img src="docs/screenshots/ios/09_currency_detail.png" width="240" alt="Forex Detail Technicals and Cross-Rates — iOS"/></td>
+  </tr>
+</table>
+
+### 💼 Portfolio & Tools
+
+<table>
+  <tr>
+    <th align="left">Screen</th>
+    <th align="center">🤖 Android</th>
+    <th align="center">🍏 iOS</th>
+  </tr>
+  <tr>
+    <td width="28%" valign="middle">
+      <strong>Encrypted Portfolio</strong><br/>
+      <sub>Crypto + BIST holdings with exact DCA cost, unrealized PnL and donut allocation</sub>
+    </td>
+    <td width="36%" align="center"><img src="docs/screenshots/05_portfolio_analytics.png" width="240" alt="Crypto and BIST Portfolio Analytics — Android"/></td>
+    <td width="36%" align="center"><img src="docs/screenshots/ios/05_portfolio_analytics.png" width="240" alt="Crypto and BIST Portfolio Analytics — iOS"/></td>
+  </tr>
+  <tr>
+    <td width="28%" valign="middle">
+      <strong>Unified Converter</strong><br/>
+      <sub>High-precision crypto ↔ fiat conversion with quick amount presets</sub>
+    </td>
+    <td width="36%" align="center"><img src="docs/screenshots/04_unified_converter.png" width="240" alt="Unified Converter — Android"/></td>
+    <td width="36%" align="center"><img src="docs/screenshots/ios/04_unified_converter.png" width="240" alt="Unified Converter — iOS"/></td>
+  </tr>
+</table>
+
+### 🔔 Alerts & Security
+
+<table>
+  <tr>
+    <th align="left">Screen</th>
+    <th align="center">🤖 Android</th>
+    <th align="center">🍏 iOS</th>
+  </tr>
+  <tr>
+    <td width="28%" valign="middle">
+      <strong>Price Alerts</strong><br/>
+      <sub>Background price alerts with per-alert toggle (WorkManager on Android, BGAppRefreshTask on iOS)</sub>
+    </td>
+    <td width="36%" align="center"><img src="docs/screenshots/06_price_alerts.png" width="240" alt="Price Alerts — Android"/></td>
+    <td width="36%" align="center"><img src="docs/screenshots/ios/06_price_alerts.png" width="240" alt="Price Alerts — iOS"/></td>
+  </tr>
+  <tr>
+    <td width="28%" valign="middle">
+      <strong>Settings & Security</strong><br/>
+      <sub>Themes, colorblind mode, TR / EN language, screen protection, biometric & PIN vault lock</sub>
+    </td>
+    <td width="36%" align="center"><img src="docs/screenshots/07_settings_security.png" width="240" alt="Coin Moino Security Settings v3.2.0 — Android"/></td>
+    <td width="36%" align="center"><img src="docs/screenshots/ios/07_settings_security.png" width="240" alt="Coin Moino Security Settings v3.2.0 — iOS"/></td>
+  </tr>
+</table>
+
+<sub>iOS screenshots: iPhone 16 Pro (iOS 18.6). Prices and indicators are live market data captured at screenshot time.</sub>
 
 ---
 
