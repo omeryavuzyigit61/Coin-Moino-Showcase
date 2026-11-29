@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/icon.png" width="96" alt="Coin Moino — Eclipse Coin App Icon"/>
+</p>
+
 # Coin Moino — Cross-Platform Crypto, Stocks (BIST & Global), Forex & Encrypted Portfolio Terminal (Android & iOS)
 
 <p align="center">
