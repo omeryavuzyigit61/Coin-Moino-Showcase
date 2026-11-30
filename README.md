@@ -5,10 +5,10 @@
 # Coin Moino — Cross-Platform Crypto, Stocks (BIST & Global), Forex & Encrypted Portfolio Terminal (Android & iOS)
 
 <p align="center">
-  <strong>Kotlin Multiplatform (KMP) • Compose Multiplatform (Android & iOS) • Live WebSockets • BIST 100 & Global Stocks • 160+ World Currencies • Technical Analysis Engine • Encrypted Local Vault • Zero Tracking</strong>
+  <strong>Kotlin Multiplatform (KMP) • Compose Multiplatform (Android & iOS) • Live WebSockets • BIST 100 & Global Stocks • 160+ World Currencies • Technical Analysis Engine • Encrypted Local Vault • Guest-First • Zero Tracking</strong>
 </p>
 
-**Coin Moino** (`com.coinmoino.app` — **v3.2.0**) is a privacy-first cross-platform financial terminal for **Android and iOS**. It delivers live cryptocurrency markets, **BIST 100 + US Equities + Global Indices + Commodities**, interactive 60 FPS candlestick & area charts with live **EMA (20/50)** overlays, **RSI (14)**, **Bollinger Bands**, **Support & Resistance Pivot Levels**, real-time order books, 160+ world currencies with inline 30-day sparklines & cross-rates, a unified crypto+fiat converter, encrypted DCA/PnL portfolio analytics, and background price alerts — **with zero user accounts and zero personal data collection**.
+**Coin Moino** (`com.coinmoino.app`) is a privacy-first cross-platform financial terminal for **Android and iOS**. It delivers live cryptocurrency markets, **BIST 100 + US Equities + Global Indices + Commodities**, interactive 60 FPS candlestick & area charts with live **EMA (20/50)** overlays, **RSI (14)**, **Bollinger Bands**, **Support & Resistance Pivot Levels**, real-time order books, 160+ world currencies with inline 30-day sparklines & cross-rates, a unified crypto+fiat converter, encrypted DCA/PnL portfolio analytics, and background price alerts — **guest-first: every feature works without an account**. An optional Google / Email sign-in (Google Firebase) only exists to back up and sync your simulated portfolio across devices.
 
 > **Note:** This public repository hosts the product showcase, live in-app screenshots, release notes, and official Google Play & Apple App Store Privacy Policy. The application source code is maintained privately.
 
@@ -174,14 +174,16 @@ Every screen is built once with **Compose Multiplatform** and shipped natively o
 | **Transport Security (MITM)** | TLS 1.3 + SPKI SHA-256 Certificate Pinning (OkHttp) + cleartext traffic disabled | TLS 1.3 + SPKI SHA-256 Certificate Pinning (Darwin `URLSession`) + ATS enforced |
 | **Encrypted Local Storage** | Android Hardware Keystore + Google Tink AES-256-GCM + SQLCipher AES-256 (`allowBackup=false`) | Apple Keychain (`ThisDeviceOnly`, iCloud sync disabled) + `NSFileProtectionComplete` (iCloud backup excluded) |
 | **App Vault Lock & Screen Shield** | `BiometricPrompt` + salted PBKDF2-HMAC-SHA256 PIN (`CharArray` RAM wiping) + `FLAG_SECURE` | Face ID / Touch ID (`LAContext`) + salted PBKDF2-HMAC-SHA256 PIN (`CharArray` RAM wiping) + App Switcher Blur Shield |
-| **Store Compliance** | Zero tracking, zero analytics, `AD_ID` permission removed | Zero tracking, zero data collected (`PrivacyInfo.xcprivacy` bundled) |
+| **Optional Cloud Account** | Firebase Auth (Google / Email) + Cloud Firestore `europe-west3`, per-UID Security Rules, in-app permanent account deletion | Same (shared KMP code) |
+| **Store Compliance** | No ads, no analytics, no tracking, `AD_ID` permission removed; Data safety declares optional account data | No tracking (`PrivacyInfo.xcprivacy` declares optional account data) |
 
 ---
 
 ## Privacy Policy (Google Play & Apple App Store)
 
-- Full bilingual Privacy Policy (English & Türkçe): **[PRIVACY_POLICY.md](PRIVACY_POLICY.md)**
-- Web URL (GitHub Pages): **https://omeryavuzyigit61.github.io/Coin-Moino-Showcase/PRIVACY_POLICY**
+- Privacy Policy (English): **[PRIVACY_POLICY.md](PRIVACY_POLICY.md)** — https://omeryavuzyigit61.github.io/Coin-Moino-Showcase/PRIVACY_POLICY
+- Gizlilik Politikası (Türkçe): **[PRIVACY_POLICY_TR.md](PRIVACY_POLICY_TR.md)** — https://omeryavuzyigit61.github.io/Coin-Moino-Showcase/PRIVACY_POLICY_TR
+- Account & Data Deletion / Hesap Silme: **[ACCOUNT_DELETION.md](ACCOUNT_DELETION.md)** — https://omeryavuzyigit61.github.io/Coin-Moino-Showcase/ACCOUNT_DELETION
 
 ---
 

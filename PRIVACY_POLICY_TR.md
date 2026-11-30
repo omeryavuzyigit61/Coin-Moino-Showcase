@@ -3,39 +3,62 @@
 **Son Güncelleme:** 2026-11-30  
 **Uygulama:** Coin Moino (`com.coinmoino.app`)  
 **Platformlar:** Android & iOS (Kotlin Multiplatform)  
+**Veri Sorumlusu / Geliştiriciler:** Ömer Yavuzyiğit & Ertuğrul Koç — yavuzyigitomer52@gmail.com  
 **English Version:** [PRIVACY_POLICY](PRIVACY_POLICY)
 
 ---
 
 ### 1. Misafir Modu ve İsteğe Bağlı Üyelik
 Coin Moino **misafir öncelikli** tasarlanmıştır: hiçbir hesap açmadan canlı kripto, borsa (BIST / ABD / Dünya / ETF / Endeks / Emtia) ve döviz piyasalarını takip edebilir, çoklu cüzdan simülasyonu ve tüm portföy analizlerini cihazınızda kullanabilirsiniz.
-- Misafir modunda hiçbir kişisel veri toplanmaz ve uzak sunuculara gönderilmez.
-- Reklam kimliği (`AD_ID`), reklam SDK'sı veya üçüncü taraf davranışsal izleme aracı kullanılmaz.
+- Misafir modunda tarafımızca hiçbir kişisel veri toplanmaz veya herhangi bir sunucuda saklanmaz; tüm verileriniz cihazınızda şifreli olarak kalır.
+- Misafir modunda da hesapla kullanımda da reklam kimliği (`AD_ID`), reklam SDK'sı, analitik SDK'sı, hata raporlama SDK'sı veya üçüncü taraf izleme aracı kullanılmaz.
 
 ### 2. Yerel Şifreli Depolama
 Cüzdanlarınız, nakit bakiyeleriniz, işlem defteriniz, sanal limit emirleriniz, fiyat alarmlarınız ve isteğe bağlı PIN özetiniz (`PBKDF2-HMAC-SHA256`) cihazınızda donanım destekli şifreleme ile saklanır:
 - **Android:** Android Hardware Keystore destekli Google Tink AES-256-GCM ve SQLCipher AES-256 Room veritabanı (`android:allowBackup="false"`).
 - **iOS:** Apple Keychain (`kSecAttrAccessibleWhenUnlockedThisDeviceOnly`, iCloud senkronizasyonuna kapalı) ve `NSFileProtectionComplete` yerel veritabanı kasası.
 
-### 3. İsteğe Bağlı Bulut Yedekleme ve Giriş (Google Firebase)
-Yalnızca kendi tercihinizle portföyünüzü buluta yedeklemek ve başka cihazlardan erişmek için **Google** veya **E-posta & Şifre** ile giriş yaparsanız:
-- **Saklanan Hesap Bilgileri:** E-posta adresi, seçtiğiniz benzersiz kullanıcı adı, doğum tarihi (13+ yaş doğrulaması için), cinsiyet seçimi ("Belirtmek İstemiyorum" seçeneği mevcuttur) ve giriş sağlayıcısı (`Google` veya `E-posta`).
-- **Saklanan Portföy Yedeği:** Sanal cüzdanlarınız, nakit bakiyeleriniz, işlem defteriniz, günlük büyüme özetleriniz ve sanal limit emirleriniz.
-- **Altyapı ve Güvenlik:** Verileriniz yalnızca **Google Firebase (Authentication & Cloud Firestore, Avrupa / Frankfurt `europe-west3` bölgesi)** üzerinde TLS 1.3 ile şifrelenerek ve katı kullanıcı bazlı güvenlik kurallarıyla (yalnızca kendi `UID`'niz erişebilir) saklanır.
-- **Satış veya Reklam Yoktur:** Verileriniz asla satılmaz, kiralanmaz, reklam amaçlı kullanılmaz veya başka kullanıcılarla paylaşılmaz.
+### 3. İsteğe Bağlı Hesap ve Bulut Yedekleme (Google Firebase)
+Yalnızca kendi tercihinizle portföyünüzü buluta yedeklemek ve başka cihazlardan erişmek için **Google** veya **E-posta & Şifre** ile giriş yaparsanız aşağıdaki veriler işlenir:
 
-### 4. Hesap ve Verileri Kalıcı Olarak Silme Hakkı
-Hesap oluşturduysanız, dilediğiniz an uygulama içinden tek dokunuşla hesabınızı, profil bilgilerinizi, kullanıcı adı kaydınızı ve tüm bulut portföy yedeklerinizi kalıcı olarak silebilirsiniz:
-- **Ayarlar → Hesap & Bulut Yedekleme → Hesabımı Kalıcı Olarak Sil**
-- Dilerseniz `yavuzyigitomer52@gmail.com` adresinden de veri silme talebinde bulunabilirsiniz.
+| Veri | Amaç | Zorunlu mu? |
+|---|---|---|
+| E-posta adresi | Giriş, şifre sıfırlama, hesabın tanınması | Evet |
+| Firebase kullanıcı kimliği (UID) | Profil ve yedeğin hesabınıza bağlanması | Evet |
+| Kullanıcı adı | Benzersiz hesap adı | Evet |
+| Doğum tarihi | 13 yaş ve üzeri olduğunuzun doğrulanması | Evet |
+| Cinsiyet | İsteğe bağlı profil alanı (varsayılan: "Belirtmek İstemiyorum") | Hayır |
+| Ad ve profil fotoğrafı bağlantısı (yalnızca Google ile giriş) | Google tarafından Firebase Authentication kaydına otomatik eklenir | Yalnızca Google ile girişte |
+| Portföy yedeği (sanal cüzdanlar, nakit bakiyeleri, işlem defteri, günlük özetler, sanal limit emirleri) | Bulut yedekleme ve cihazlar arası senkronizasyon | Yedekleme yaptığınızda |
 
-### 5. Piyasa Veri Kaynakları ve SSL Sabitleme
-Canlı piyasa verileri yalnızca halka açık Binance, Yahoo Finance, Frankfurter ECB ve Open ExchangeRate-API uç noktalarından TLS 1.3 + SPKI SHA-256 Sertifika Sabitleme ile alınır. Piyasa veri sunucularına kişisel veri gönderilmez.
+- **Hizmet sağlayıcı:** Veriler, veri işleyen sıfatıyla **Google Firebase** tarafından işlenir. Profil ve portföy verileri **Cloud Firestore, `europe-west3` (Frankfurt)** bölgesinde saklanır. Giriş bilgileri, Google'ın küresel altyapısında çalışan **Firebase Authentication** tarafından yönetilir (bu altyapı AB ve Türkiye dışındaki sunucuları içerebilir; bu kapsamda yurt dışına veri aktarımı gerçekleşebilir). Google, kötüye kullanımı önlemek amacıyla giriş sırasında IP adresi gibi teknik bilgileri işleyebilir. Ayrıntılar: [Firebase Gizlilik ve Güvenlik](https://firebase.google.com/support/privacy).
+- **Güvenlik:** Tüm trafik aktarım sırasında HTTPS/TLS ile şifrelenir; Firestore Güvenlik Kuralları sayesinde kayıtlarınızı yalnızca kendi hesabınız okuyup yazabilir.
+- **Satış veya reklam yoktur:** Verileriniz asla satılmaz, kiralanmaz, reklam amaçlı kullanılmaz veya başka kullanıcılara gösterilmez.
+- **13 yaş altı:** Yaş kontrolünde kullanıcının 13 yaşından küçük olduğu anlaşılırsa hesap ve ilgili tüm bulut verileri anında silinir.
 
-### 6. Çocukların Gizliliği ve Yasal Uyarı
-Coin Moino 13 yaşından küçük çocuklara yönelik değildir. Uygulamadaki tüm piyasa verileri ve cüzdan simülasyonları yalnızca bilgilendirme amaçlıdır; alım-satım aracılığı, saklama hizmeti veya yatırım tavsiyesi değildir.
+### 4. Saklama Süresi
+- Hesap ve yedek verileri **yalnızca hesabınız açık olduğu sürece** saklanır.
+- Hesabınızı sildiğinizde profiliniz, kullanıcı adınız ve bulut yedekleriniz Cloud Firestore'dan anında silinir ve Firebase Authentication hesabınız kaldırılır. Google altyapısındaki yedek kopyalar Google'ın standart silme süreleri içinde temizlenir.
+- Cihazınızdaki yerel veriler, siz silene veya uygulamayı kaldırana kadar cihazınızda kalır.
 
-### 7. İletişim
+### 5. Hesap ve Verileri Silme
+Hesabınızı ve ilgili tüm bulut verilerinizi dilediğiniz an kalıcı olarak silebilirsiniz:
+- **Uygulama içinden:** Ayarlar → Hesap & Bulut Yedekleme → Hesabımı Kalıcı Olarak Sil
+- **Uygulama olmadan:** [Hesap Silme sayfasındaki](ACCOUNT_DELETION) adımları izleyin veya kayıtlı e-posta adresinizden `yavuzyigitomer52@gmail.com` adresine yazın. Talepler en geç **30 gün** içinde tamamlanır.
+
+### 6. Haklarınız (KVKK ve GDPR)
+6698 sayılı KVKK'nın 11. maddesi ve GDPR kapsamında kişisel verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini veya silinmesini isteme, işlemeye itiraz etme ve Kişisel Verileri Koruma Kurulu'na şikâyette bulunma haklarına sahipsiniz. Hesap verilerinin işlenmesinin hukuki dayanağı, talep ettiğiniz isteğe bağlı yedekleme hizmetinin sunulması (sözleşmenin ifası) ve gerektiğinde açık rızanızdır. Haklarınızı kullanmak için `yavuzyigitomer52@gmail.com` adresine yazabilirsiniz.
+
+### 7. Piyasa Veri Kaynakları ve SSL Sabitleme
+Canlı piyasa verileri yalnızca halka açık Binance, Yahoo Finance, Frankfurter ECB ve Open ExchangeRate-API uç noktalarından HTTPS/WSS ve SPKI SHA-256 Sertifika Sabitleme ile alınır. Piyasa veri sunucularına kişisel veri gönderilmez (her internet isteğinde olduğu gibi bu sağlayıcılar IP adresinizi görebilir).
+
+### 8. Çocukların Gizliliği ve Yasal Uyarı
+Coin Moino 13 yaşından küçük çocuklara yönelik değildir ve 13 yaş altı kullanıcıların hesap oluşturması engellenir. Uygulamadaki tüm piyasa verileri ve cüzdan simülasyonları yalnızca bilgilendirme amaçlıdır; alım-satım aracılığı, saklama hizmeti veya yatırım tavsiyesi değildir.
+
+### 9. Politika Değişiklikleri
+Uygulamalarımız değiştiğinde bu sayfayı ve "Son Güncelleme" tarihini güncelleriz. Önemli değişiklikler uygulamanın sürüm notlarında da duyurulur.
+
+### 10. İletişim
 - **Geliştiriciler:** Ömer Yavuzyiğit & Ertuğrul Koç
 - **E-posta:** yavuzyigitomer52@gmail.com
 - **Destek:** https://github.com/omeryavuzyigit61/Coin-Moino-Showcase/issues
