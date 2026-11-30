@@ -3,7 +3,7 @@
 **Son Güncelleme:** 2026-11-30  
 **Uygulama:** Coin Moino (`com.coinmoino.app`)  
 **Platformlar:** Android & iOS (Kotlin Multiplatform)  
-**Veri Sorumlusu / Geliştiriciler:** Ömer Yavuzyiğit & Ertuğrul Koç — yavuzyigitomer52@gmail.com  
+**Veri Sorumlusu / Geliştiriciler:** Ömer Yavuzyiğit & Ertuğrul Koç — pandadombik@gmail.com  
 **English Version:** [PRIVACY_POLICY](PRIVACY_POLICY)
 
 ---
@@ -44,10 +44,10 @@ Yalnızca kendi tercihinizle portföyünüzü buluta yedeklemek ve başka cihazl
 ### 5. Hesap ve Verileri Silme
 Hesabınızı ve ilgili tüm bulut verilerinizi dilediğiniz an kalıcı olarak silebilirsiniz:
 - **Uygulama içinden:** Ayarlar → Hesap & Bulut Yedekleme → Hesabımı Kalıcı Olarak Sil
-- **Uygulama olmadan:** [Hesap Silme sayfasındaki](ACCOUNT_DELETION) adımları izleyin veya kayıtlı e-posta adresinizden `yavuzyigitomer52@gmail.com` adresine yazın. Talepler en geç **30 gün** içinde tamamlanır.
+- **Uygulama olmadan:** [Hesap Silme sayfasındaki](ACCOUNT_DELETION) adımları izleyin veya kayıtlı e-posta adresinizden `pandadombik@gmail.com` adresine yazın. Talepler en geç **30 gün** içinde tamamlanır.
 
 ### 6. Haklarınız (KVKK ve GDPR)
-6698 sayılı KVKK'nın 11. maddesi ve GDPR kapsamında kişisel verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini veya silinmesini isteme, işlemeye itiraz etme ve Kişisel Verileri Koruma Kurulu'na şikâyette bulunma haklarına sahipsiniz. Hesap verilerinin işlenmesinin hukuki dayanağı, talep ettiğiniz isteğe bağlı yedekleme hizmetinin sunulması (sözleşmenin ifası) ve gerektiğinde açık rızanızdır. Haklarınızı kullanmak için `yavuzyigitomer52@gmail.com` adresine yazabilirsiniz.
+6698 sayılı KVKK'nın 11. maddesi ve GDPR kapsamında kişisel verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini veya silinmesini isteme, işlemeye itiraz etme ve Kişisel Verileri Koruma Kurulu'na şikâyette bulunma haklarına sahipsiniz. Hesap verilerinin işlenmesinin hukuki dayanağı, talep ettiğiniz isteğe bağlı yedekleme hizmetinin sunulması (sözleşmenin ifası) ve gerektiğinde açık rızanızdır. Haklarınızı kullanmak için `pandadombik@gmail.com` adresine yazabilirsiniz.
 
 ### 7. Piyasa Veri Kaynakları ve SSL Sabitleme
 Canlı piyasa verileri yalnızca halka açık Binance, Yahoo Finance, Frankfurter ECB ve Open ExchangeRate-API uç noktalarından HTTPS/WSS ve SPKI SHA-256 Sertifika Sabitleme ile alınır. Piyasa veri sunucularına kişisel veri gönderilmez (her internet isteğinde olduğu gibi bu sağlayıcılar IP adresinizi görebilir).
@@ -60,5 +60,5 @@ Uygulamalarımız değiştiğinde bu sayfayı ve "Son Güncelleme" tarihini gün
 
 ### 10. İletişim
 - **Geliştiriciler:** Ömer Yavuzyiğit & Ertuğrul Koç
-- **E-posta:** yavuzyigitomer52@gmail.com
+- **E-posta:** pandadombik@gmail.com
 - **Destek:** https://github.com/omeryavuzyigit61/Coin-Moino-Showcase/issues

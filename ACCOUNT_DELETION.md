@@ -16,7 +16,7 @@ Hesap açmak isteğe bağlıdır. Hiç giriş yapmadıysanız sunucularımızda 
 4. If the app asks you to sign in again (a security requirement), sign out, sign back in, and repeat step 3.
 
 ### Option 2 — Without the app
-Send an email to **yavuzyigitomer52@gmail.com** from the email address registered to your account:
+Send an email to **pandadombik@gmail.com** from the email address registered to your account:
 - **Subject:** `Coin Moino – Delete my account`
 - **Body:** your username (optional)
 
@@ -42,7 +42,7 @@ Nothing is kept on our servers. Residual copies in Google Firebase infrastructur
 4. Uygulama güvenlik gereği yeniden giriş isterse çıkış yapıp tekrar giriş yapın ve 3. adımı tekrarlayın.
 
 ### Yöntem 2 — Uygulama olmadan
-Hesabınıza kayıtlı e-posta adresinden **yavuzyigitomer52@gmail.com** adresine e-posta gönderin:
+Hesabınıza kayıtlı e-posta adresinden **pandadombik@gmail.com** adresine e-posta gönderin:
 - **Konu:** `Coin Moino – Hesabımı sil`
 - **İçerik:** kullanıcı adınız (isteğe bağlı)
 

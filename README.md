@@ -191,4 +191,4 @@ Every screen is built once with **Compose Multiplatform** and shipped natively o
 
 - **Issues / Feature Requests:** [GitHub Issues](https://github.com/omeryavuzyigit61/Coin-Moino-Showcase/issues)
 - **Developers:** Ömer Yavuzyiğit & Ertuğrul Koç
-- **Contact:** yavuzyigitomer52@gmail.com
+- **Contact:** pandadombik@gmail.com

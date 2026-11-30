@@ -3,7 +3,7 @@
 **Last Updated:** 2026-11-30  
 **Application:** Coin Moino (`com.coinmoino.app`)  
 **Platforms:** Android & iOS (Kotlin Multiplatform)  
-**Data Controller / Developers:** Ömer Yavuzyiğit & Ertuğrul Koç — yavuzyigitomer52@gmail.com  
+**Data Controller / Developers:** Ömer Yavuzyiğit & Ertuğrul Koç — pandadombik@gmail.com  
 **Turkish Version:** [PRIVACY_POLICY_TR](PRIVACY_POLICY_TR)
 
 ---
@@ -44,10 +44,10 @@ Only if you voluntarily sign in with **Google** or **Email & Password** to back 
 ### 5. Account & Data Deletion
 You can permanently delete your account and all associated cloud data at any time:
 - **In the app:** Settings → Account & Cloud Backup → Permanently Delete Account
-- **Without the app:** follow the steps on our [Account Deletion page](ACCOUNT_DELETION) or email `yavuzyigitomer52@gmail.com` from your registered email address. Requests are completed within **30 days**.
+- **Without the app:** follow the steps on our [Account Deletion page](ACCOUNT_DELETION) or email `pandadombik@gmail.com` from your registered email address. Requests are completed within **30 days**.
 
 ### 6. Your Rights (GDPR & KVKK)
-Depending on your location, you have the right to access, correct, export, or delete your personal data, to object to or restrict its processing, and to lodge a complaint with your data protection authority (e.g. KVKK in Turkey). The legal basis for processing account data is the performance of the optional backup service you request (and your consent where applicable). To exercise your rights, email `yavuzyigitomer52@gmail.com`.
+Depending on your location, you have the right to access, correct, export, or delete your personal data, to object to or restrict its processing, and to lodge a complaint with your data protection authority (e.g. KVKK in Turkey). The legal basis for processing account data is the performance of the optional backup service you request (and your consent where applicable). To exercise your rights, email `pandadombik@gmail.com`.
 
 ### 7. Public Market Data APIs & SSL Pinning
 Live public market quotes and charts are fetched directly over HTTPS/WSS with SPKI SHA-256 Certificate Pinning from Binance Public Market Data, Yahoo Finance Public Market Data, Frankfurter ECB, and Open ExchangeRate-API. No personal data is sent to market data endpoints (as with any internet request, these providers can see your IP address).
@@ -60,5 +60,5 @@ We will update this page and the "Last Updated" date when our practices change. 
 
 ### 10. Contact
 - **Developers:** Ömer Yavuzyiğit & Ertuğrul Koç
-- **Email:** yavuzyigitomer52@gmail.com
+- **Email:** pandadombik@gmail.com
 - **Support:** https://github.com/omeryavuzyigit61/Coin-Moino-Showcase/issues
