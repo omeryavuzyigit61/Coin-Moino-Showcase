@@ -23,10 +23,11 @@ Send an email to **pandadombik@gmail.com** from the email address registered to 
 We verify that the request comes from the account owner and complete the deletion within **30 days**, then confirm by email.
 
 ### What is deleted
-- Your Firebase Authentication account (email address, sign-in method, and, for Google sign-in, the name and profile photo link provided by Google)
+- Your Firebase Authentication account (email address, sign-in method, and the name / profile photo link provided by Google or Apple sign-in)
 - Your profile (username, birth date, gender)
 - Your username reservation
 - All cloud portfolio backups (simulated wallets, balances, trade ledger, snapshots, virtual limit orders)
+- All of your Monthly League entries, for every month (anonymous handle, return, trade count, win rate)
 
 ### What is kept
 Nothing is kept on our servers. Residual copies in Google Firebase infrastructure backups are purged according to Google's standard deletion timelines. Data stored locally on your device stays there until you delete it in the app or uninstall the app.
@@ -49,10 +50,11 @@ Hesabınıza kayıtlı e-posta adresinden **pandadombik@gmail.com** adresine e-p
 Talebin hesap sahibinden geldiğini doğrular, silme işlemini en geç **30 gün** içinde tamamlar ve e-posta ile bildiririz.
 
 ### Silinen veriler
-- Firebase Authentication hesabınız (e-posta adresi, giriş yöntemi ve Google ile girişte Google'ın sağladığı ad ve profil fotoğrafı bağlantısı)
+- Firebase Authentication hesabınız (e-posta adresi, giriş yöntemi ve Google veya Apple ile girişte sağlanan ad / profil fotoğrafı bağlantısı)
 - Profiliniz (kullanıcı adı, doğum tarihi, cinsiyet)
 - Kullanıcı adı rezervasyonunuz
 - Tüm bulut portföy yedekleriniz (sanal cüzdanlar, bakiyeler, işlem defteri, özetler, sanal limit emirleri)
+- Tüm aylara ait Aylık Lig kayıtlarınız (anonim takma ad, getiri, işlem sayısı, başarı oranı)
 
 ### Saklanan veriler
 Sunucularımızda hiçbir veri saklanmaz. Google Firebase altyapı yedeklerindeki kalıntı kopyalar Google'ın standart silme süreleri içinde temizlenir. Cihazınızdaki yerel veriler, uygulama içinden silene veya uygulamayı kaldırana kadar cihazınızda kalır.

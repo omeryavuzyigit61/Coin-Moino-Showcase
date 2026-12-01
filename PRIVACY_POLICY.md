@@ -1,6 +1,6 @@
 # Coin Moino — Privacy Policy (English)
 
-**Last Updated:** 2026-11-30  
+**Last Updated:** 2026-12-01  
 **Application:** Coin Moino (`com.coinmoino.app`)  
 **Platforms:** Android & iOS (Kotlin Multiplatform)  
 **Data Controller / Developers:** Ömer Yavuzyiğit & Ertuğrul Koç — pandadombik@gmail.com  
@@ -19,7 +19,7 @@ All local wallets, cash balances, double-entry ledger records, virtual limit ord
 - **iOS:** Apple Keychain (`kSecAttrAccessibleWhenUnlockedThisDeviceOnly`, excluded from iCloud sync) and `NSFileProtectionComplete` local database vault.
 
 ### 3. Optional Account & Cloud Backup (Google Firebase)
-Only if you voluntarily sign in with **Google** or **Email & Password** to back up your portfolio and sync it across devices, we process the following data:
+Only if you voluntarily sign in with **Google**, **Apple** (iOS) or **Email & Password** to back up your portfolio and sync it across devices, we process the following data:
 
 | Data | Purpose | Required? |
 |---|---|---|
@@ -29,36 +29,51 @@ Only if you voluntarily sign in with **Google** or **Email & Password** to back 
 | Birth date | Verifying you are at least 13 years old | Yes |
 | Gender | Optional profile field ("Prefer not to say" is the default) | No |
 | Name & profile photo link (Google sign-in only) | Automatically provided by Google to Firebase Authentication | Only with Google sign-in |
+| Name and email address (Apple sign-in, iOS only) | Provided by Apple on first sign-in; you may choose Apple's "Hide My Email" relay address | Only with Apple sign-in |
 | Portfolio backup (simulated wallets, cash balances, trade ledger, daily snapshots, virtual limit orders) | Cloud backup & cross-device sync | Yes, when you back up |
 
 - **Service providers:** Data is processed by **Google Firebase** as our processor. Profile and portfolio data are stored in **Cloud Firestore, `europe-west3` (Frankfurt)**. Sign-in credentials are handled by **Firebase Authentication**, which Google operates on its global infrastructure (this may include servers outside the EU/Turkey). To prevent abuse, Google may process technical data such as your IP address when you sign in. See [Firebase Privacy & Security](https://firebase.google.com/support/privacy).
 - **Security:** All traffic is encrypted in transit (HTTPS/TLS), and Firestore Security Rules ensure that only your own authenticated account can read or write your records.
-- **No sale, no advertising:** Your data is never sold, rented, used for advertising, or shown to other users.
+- **No sale, no advertising:** Your data is never sold, rented or used for advertising. Nothing is shown to other users, except the anonymous league score you choose to publish (see section 4).
 - **Under 13:** If the age check shows a user is under 13, the account and all related cloud data are deleted immediately.
 
-### 4. Data Retention
+### 4. Optional Monthly League (public, anonymous)
+The Monthly League is opt-in and uses a separate simulated wallet. Data is published **only when you tap "Publish my score"** while signed in.
+- **What is published:** an anonymous handle derived from your account ID (e.g. `#4F2A9C`), your Firebase user ID (as the record's technical identifier), the month, your simulated return %, trade count and win rate.
+- **What is never published:** your username, email address, birth date, gender or portfolio details.
+- **Who can see it:** anyone using the app, including people without an account.
+- **Removal:** all of your league entries for every month are deleted when you delete your account, or on request at `pandadombik@gmail.com`.
+- League results are simulated, carry no prizes and are not investment advice.
+
+### 5. Data Retention
 - Account and backup data are kept **only while your account exists**.
 - When you delete your account, your profile, username, and cloud backups are deleted immediately from Cloud Firestore, and your Firebase Authentication account is removed. Residual copies in Google's infrastructure backups are purged according to Google's standard deletion timelines.
 - Local data on your device is kept until you delete it or uninstall the app.
 
-### 5. Account & Data Deletion
-You can permanently delete your account and all associated cloud data at any time:
+### 6. Account & Data Deletion
+You can permanently delete your account and all associated cloud data, including all league entries, at any time:
 - **In the app:** Settings → Account & Cloud Backup → Permanently Delete Account
 - **Without the app:** follow the steps on our [Account Deletion page](ACCOUNT_DELETION) or email `pandadombik@gmail.com` from your registered email address. Requests are completed within **30 days**.
 
-### 6. Your Rights (GDPR & KVKK)
+### 7. Your Rights (GDPR & KVKK)
 Depending on your location, you have the right to access, correct, export, or delete your personal data, to object to or restrict its processing, and to lodge a complaint with your data protection authority (e.g. KVKK in Turkey). The legal basis for processing account data is the performance of the optional backup service you request (and your consent where applicable). To exercise your rights, email `pandadombik@gmail.com`.
 
-### 7. Public Market Data APIs & SSL Pinning
-Live public market quotes and charts are fetched directly over HTTPS/WSS with SPKI SHA-256 Certificate Pinning from Binance Public Market Data, Yahoo Finance Public Market Data, Frankfurter ECB, and Open ExchangeRate-API. No personal data is sent to market data endpoints (as with any internet request, these providers can see your IP address).
+### 8. Market Data Providers & Network Security
+The app loads public market data directly from these providers. No personal data is sent to them; as with any internet request, they can see your IP address.
+- **Binance** (spot prices, charts, order book; futures funding rate) and **Yahoo Finance** (stock prices, charts, dividends)
+- **Frankfurter (ECB)** and **Open ExchangeRate-API** (exchange rates)
+- **alternative.me** (Crypto Fear & Greed Index)
+- Logo and flag images from **CoinCap, jsDelivr, Binance static assets, Financial Modeling Prep, Parqet** and **flagcdn**
 
-### 8. Children's Privacy & Financial Disclaimer
+All connections use HTTPS; connections to Binance spot, Yahoo Finance, Frankfurter and Open ExchangeRate-API additionally use SPKI SHA-256 certificate pinning.
+
+### 9. Children's Privacy & Financial Disclaimer
 Coin Moino is not directed to children under the age of 13, and account creation is blocked for users under 13. All displayed market data and simulated wallet calculations are strictly informational and do **not** constitute investment advice, brokerage, or custody.
 
-### 9. Changes to This Policy
+### 10. Changes to This Policy
 We will update this page and the "Last Updated" date when our practices change. Significant changes will also be announced in the app's release notes.
 
-### 10. Contact
+### 11. Contact
 - **Developers:** Ömer Yavuzyiğit & Ertuğrul Koç
 - **Email:** pandadombik@gmail.com
 - **Support:** https://github.com/omeryavuzyigit61/Coin-Moino-Showcase/issues

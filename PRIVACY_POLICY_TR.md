@@ -1,6 +1,6 @@
 # Coin Moino — Gizlilik Politikası (Türkçe)
 
-**Son Güncelleme:** 2026-11-30  
+**Son Güncelleme:** 2026-12-01  
 **Uygulama:** Coin Moino (`com.coinmoino.app`)  
 **Platformlar:** Android & iOS (Kotlin Multiplatform)  
 **Veri Sorumlusu / Geliştiriciler:** Ömer Yavuzyiğit & Ertuğrul Koç — pandadombik@gmail.com  
@@ -19,7 +19,7 @@ Cüzdanlarınız, nakit bakiyeleriniz, işlem defteriniz, sanal limit emirlerini
 - **iOS:** Apple Keychain (`kSecAttrAccessibleWhenUnlockedThisDeviceOnly`, iCloud senkronizasyonuna kapalı) ve `NSFileProtectionComplete` yerel veritabanı kasası.
 
 ### 3. İsteğe Bağlı Hesap ve Bulut Yedekleme (Google Firebase)
-Yalnızca kendi tercihinizle portföyünüzü buluta yedeklemek ve başka cihazlardan erişmek için **Google** veya **E-posta & Şifre** ile giriş yaparsanız aşağıdaki veriler işlenir:
+Yalnızca kendi tercihinizle portföyünüzü buluta yedeklemek ve başka cihazlardan erişmek için **Google**, **Apple** (iOS) veya **E-posta & Şifre** ile giriş yaparsanız aşağıdaki veriler işlenir:
 
 | Veri | Amaç | Zorunlu mu? |
 |---|---|---|
@@ -29,36 +29,51 @@ Yalnızca kendi tercihinizle portföyünüzü buluta yedeklemek ve başka cihazl
 | Doğum tarihi | 13 yaş ve üzeri olduğunuzun doğrulanması | Evet |
 | Cinsiyet | İsteğe bağlı profil alanı (varsayılan: "Belirtmek İstemiyorum") | Hayır |
 | Ad ve profil fotoğrafı bağlantısı (yalnızca Google ile giriş) | Google tarafından Firebase Authentication kaydına otomatik eklenir | Yalnızca Google ile girişte |
+| Ad ve e-posta adresi (Apple ile giriş, yalnızca iOS) | İlk girişte Apple tarafından iletilir; Apple'ın "E-postamı Gizle" yönlendirme adresini seçebilirsiniz | Yalnızca Apple ile girişte |
 | Portföy yedeği (sanal cüzdanlar, nakit bakiyeleri, işlem defteri, günlük özetler, sanal limit emirleri) | Bulut yedekleme ve cihazlar arası senkronizasyon | Yedekleme yaptığınızda |
 
 - **Hizmet sağlayıcı:** Veriler, veri işleyen sıfatıyla **Google Firebase** tarafından işlenir. Profil ve portföy verileri **Cloud Firestore, `europe-west3` (Frankfurt)** bölgesinde saklanır. Giriş bilgileri, Google'ın küresel altyapısında çalışan **Firebase Authentication** tarafından yönetilir (bu altyapı AB ve Türkiye dışındaki sunucuları içerebilir; bu kapsamda yurt dışına veri aktarımı gerçekleşebilir). Google, kötüye kullanımı önlemek amacıyla giriş sırasında IP adresi gibi teknik bilgileri işleyebilir. Ayrıntılar: [Firebase Gizlilik ve Güvenlik](https://firebase.google.com/support/privacy).
 - **Güvenlik:** Tüm trafik aktarım sırasında HTTPS/TLS ile şifrelenir; Firestore Güvenlik Kuralları sayesinde kayıtlarınızı yalnızca kendi hesabınız okuyup yazabilir.
-- **Satış veya reklam yoktur:** Verileriniz asla satılmaz, kiralanmaz, reklam amaçlı kullanılmaz veya başka kullanıcılara gösterilmez.
+- **Satış veya reklam yoktur:** Verileriniz asla satılmaz, kiralanmaz veya reklam amaçlı kullanılmaz. Kendi isteğinizle yayınladığınız anonim lig skoru dışında hiçbir veriniz başka kullanıcılara gösterilmez (bkz. bölüm 4).
 - **13 yaş altı:** Yaş kontrolünde kullanıcının 13 yaşından küçük olduğu anlaşılırsa hesap ve ilgili tüm bulut verileri anında silinir.
 
-### 4. Saklama Süresi
+### 4. İsteğe Bağlı Aylık Lig (herkese açık, anonim)
+Aylık Lig isteğe bağlıdır ve ayrı bir sanal cüzdan kullanır. Veriler **yalnızca giriş yapmışken "Skorumu Lige Yayınla"ya dokunduğunuzda** yayınlanır.
+- **Yayınlananlar:** hesap kimliğinizden türetilen anonim takma ad (örn. `#4F2A9C`), kaydın teknik kimliği olarak Firebase kullanıcı kimliğiniz (UID), ay, sanal getiri yüzdeniz, işlem sayınız ve başarı oranınız.
+- **Asla yayınlanmayanlar:** kullanıcı adınız, e-posta adresiniz, doğum tarihiniz, cinsiyetiniz ve portföy ayrıntılarınız.
+- **Kimler görebilir:** uygulamayı kullanan herkes (hesabı olmayanlar dahil).
+- **Kaldırma:** Hesabınızı sildiğinizde tüm aylara ait lig kayıtlarınız silinir; `pandadombik@gmail.com` adresinden de kaldırılmasını isteyebilirsiniz.
+- Lig sonuçları simülasyondur, ödül içermez ve yatırım tavsiyesi değildir.
+
+### 5. Saklama Süresi
 - Hesap ve yedek verileri **yalnızca hesabınız açık olduğu sürece** saklanır.
 - Hesabınızı sildiğinizde profiliniz, kullanıcı adınız ve bulut yedekleriniz Cloud Firestore'dan anında silinir ve Firebase Authentication hesabınız kaldırılır. Google altyapısındaki yedek kopyalar Google'ın standart silme süreleri içinde temizlenir.
 - Cihazınızdaki yerel veriler, siz silene veya uygulamayı kaldırana kadar cihazınızda kalır.
 
-### 5. Hesap ve Verileri Silme
-Hesabınızı ve ilgili tüm bulut verilerinizi dilediğiniz an kalıcı olarak silebilirsiniz:
+### 6. Hesap ve Verileri Silme
+Hesabınızı ve tüm lig kayıtlarınız dahil ilgili bütün bulut verilerinizi dilediğiniz an kalıcı olarak silebilirsiniz:
 - **Uygulama içinden:** Ayarlar → Hesap & Bulut Yedekleme → Hesabımı Kalıcı Olarak Sil
 - **Uygulama olmadan:** [Hesap Silme sayfasındaki](ACCOUNT_DELETION) adımları izleyin veya kayıtlı e-posta adresinizden `pandadombik@gmail.com` adresine yazın. Talepler en geç **30 gün** içinde tamamlanır.
 
-### 6. Haklarınız (KVKK ve GDPR)
+### 7. Haklarınız (KVKK ve GDPR)
 6698 sayılı KVKK'nın 11. maddesi ve GDPR kapsamında kişisel verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini veya silinmesini isteme, işlemeye itiraz etme ve Kişisel Verileri Koruma Kurulu'na şikâyette bulunma haklarına sahipsiniz. Hesap verilerinin işlenmesinin hukuki dayanağı, talep ettiğiniz isteğe bağlı yedekleme hizmetinin sunulması (sözleşmenin ifası) ve gerektiğinde açık rızanızdır. Haklarınızı kullanmak için `pandadombik@gmail.com` adresine yazabilirsiniz.
 
-### 7. Piyasa Veri Kaynakları ve SSL Sabitleme
-Canlı piyasa verileri yalnızca halka açık Binance, Yahoo Finance, Frankfurter ECB ve Open ExchangeRate-API uç noktalarından HTTPS/WSS ve SPKI SHA-256 Sertifika Sabitleme ile alınır. Piyasa veri sunucularına kişisel veri gönderilmez (her internet isteğinde olduğu gibi bu sağlayıcılar IP adresinizi görebilir).
+### 8. Piyasa Veri Sağlayıcıları ve Ağ Güvenliği
+Uygulama halka açık piyasa verilerini doğrudan aşağıdaki sağlayıcılardan alır. Bu sağlayıcılara kişisel veri gönderilmez; her internet isteğinde olduğu gibi IP adresinizi görebilirler.
+- **Binance** (spot fiyatlar, grafikler, emir defteri; vadeli işlem fonlama oranı) ve **Yahoo Finance** (hisse fiyatları, grafikler, temettüler)
+- **Frankfurter (ECB)** ve **Open ExchangeRate-API** (döviz kurları)
+- **alternative.me** (Kripto Korku & Açgözlülük Endeksi)
+- **CoinCap, jsDelivr, Binance statik dosyaları, Financial Modeling Prep, Parqet** ve **flagcdn** üzerinden logo ve bayrak görselleri
 
-### 8. Çocukların Gizliliği ve Yasal Uyarı
+Tüm bağlantılar HTTPS kullanır; Binance spot, Yahoo Finance, Frankfurter ve Open ExchangeRate-API bağlantılarında ayrıca SPKI SHA-256 sertifika sabitleme uygulanır.
+
+### 9. Çocukların Gizliliği ve Yasal Uyarı
 Coin Moino 13 yaşından küçük çocuklara yönelik değildir ve 13 yaş altı kullanıcıların hesap oluşturması engellenir. Uygulamadaki tüm piyasa verileri ve cüzdan simülasyonları yalnızca bilgilendirme amaçlıdır; alım-satım aracılığı, saklama hizmeti veya yatırım tavsiyesi değildir.
 
-### 9. Politika Değişiklikleri
+### 10. Politika Değişiklikleri
 Uygulamalarımız değiştiğinde bu sayfayı ve "Son Güncelleme" tarihini güncelleriz. Önemli değişiklikler uygulamanın sürüm notlarında da duyurulur.
 
-### 10. İletişim
+### 11. İletişim
 - **Geliştiriciler:** Ömer Yavuzyiğit & Ertuğrul Koç
 - **E-posta:** pandadombik@gmail.com
 - **Destek:** https://github.com/omeryavuzyigit61/Coin-Moino-Showcase/issues
