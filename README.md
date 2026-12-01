@@ -14,7 +14,7 @@
 
 ---
 
-## Live In-App Screenshots — Android & iOS (v1.4.3)
+## Live In-App Screenshots — Android & iOS (v1.4.4)
 
 Every screen is built once with **Compose Multiplatform** and shipped natively on both platforms. Each row shows the same screen on **Android** (left) and **iOS** (right).
 
