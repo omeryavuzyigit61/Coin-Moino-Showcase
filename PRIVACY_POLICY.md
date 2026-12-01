@@ -38,7 +38,7 @@ Only if you voluntarily sign in with **Google**, **Apple** (iOS) or **Email & Pa
 - **Under 13:** If the age check shows a user is under 13, the account and all related cloud data are deleted immediately.
 
 ### 4. Optional Monthly League (public, anonymous)
-The Monthly League is opt-in and uses a separate simulated wallet. Data is published **only when you tap "Publish my score"** while signed in.
+The Monthly League is opt-in and uses a separate simulated wallet. Data is published **only when you tap "Publish My Score"** while signed in.
 - **What is published:** an anonymous handle derived from your account ID (e.g. `#4F2A9C`), your Firebase user ID (as the record's technical identifier), the month, your simulated return %, trade count and win rate.
 - **What is never published:** your username, email address, birth date, gender or portfolio details.
 - **Who can see it:** anyone using the app, including people without an account.
