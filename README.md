@@ -14,15 +14,16 @@
 
 ---
 
-## Live In-App Screenshots — Android & iOS (v3.2.0)
+## Live In-App Screenshots — Android & iOS (v1.4.3)
 
 Every screen is built once with **Compose Multiplatform** and shipped natively on both platforms. Each row shows the same screen on **Android** (left) and **iOS** (right).
 
 <p align="center">
   <a href="#-live-markets">Live Markets</a> ·
   <a href="#-detail-terminals--technical-analysis">Detail Terminals</a> ·
-  <a href="#-portfolio--tools">Portfolio & Tools</a> ·
-  <a href="#-alerts--security">Alerts & Security</a>
+  <a href="#-pro-trading--analytics-new">Pro Trading &amp; Analytics</a> ·
+  <a href="#-portfolio--tools">Portfolio &amp; Tools</a> ·
+  <a href="#-alerts--security">Alerts &amp; Security</a>
 </p>
 
 ### 📈 Live Markets
@@ -35,26 +36,26 @@ Every screen is built once with **Compose Multiplatform** and shipped natively o
   </tr>
   <tr>
     <td width="28%" valign="middle">
-      <strong>Crypto Markets</strong><br/>
-      <sub>Live WebSocket prices, Market Pulse strip, inline sparklines & quote filters (ALL · FAVORITES · USDT · BTC · ETH)</sub>
+      <strong>Crypto Markets &amp; Fear &amp; Greed</strong><br/>
+      <sub>Live WebSocket prices, Crypto Fear &amp; Greed Index (0–100 + 7D trend), Market Heatmap button, Market Pulse strip &amp; quote filters</sub>
     </td>
-    <td width="36%" align="center"><img src="docs/screenshots/01_markets.png" width="240" alt="Live Crypto Markets — Android"/></td>
+    <td width="36%" align="center"><img src="docs/screenshots/01_markets.png" width="240" alt="Live Crypto Markets and Fear and Greed — Android"/></td>
     <td width="36%" align="center"><img src="docs/screenshots/ios/01_markets.png" width="240" alt="Live Crypto Markets — iOS"/></td>
   </tr>
   <tr>
     <td width="28%" valign="middle">
-      <strong>Stocks — Borsa (BIST & Global)</strong><br/>
-      <sub>BIST 100 / 30 leaders, US equities, global indices & commodities with inline sparklines</sub>
+      <strong>Stocks — Borsa (BIST &amp; Global)</strong><br/>
+      <sub>BIST 100 / 30 leaders, US equities, global indices, commodities, live WebSocket &amp; Market Heatmap</sub>
     </td>
     <td width="36%" align="center"><img src="docs/screenshots/08_stocks_bist.png" width="240" alt="Borsa BIST and Global Stocks — Android"/></td>
     <td width="36%" align="center"><img src="docs/screenshots/ios/08_stocks_bist.png" width="240" alt="Borsa BIST and Global Stocks — iOS"/></td>
   </tr>
   <tr>
     <td width="28%" valign="middle">
-      <strong>Forex Rates</strong><br/>
-      <sub>160+ world currencies with inline 30-day trend sparklines and source badges (ECB · ER-API)</sub>
+      <strong>Forex &amp; Precious Metals</strong><br/>
+      <sub>160+ world currencies, Gold (Gram, Quarter, Half, Full, Ons) &amp; Silver with 30-day sparklines and source badges</sub>
     </td>
-    <td width="36%" align="center"><img src="docs/screenshots/03_currency_rates.png" width="240" alt="Forex Rates with Inline Sparklines — Android"/></td>
+    <td width="36%" align="center"><img src="docs/screenshots/03_currency_rates.png" width="240" alt="Forex Rates and Precious Metals — Android"/></td>
     <td width="36%" align="center"><img src="docs/screenshots/ios/03_currency_rates.png" width="240" alt="Forex Rates with Inline Sparklines — iOS"/></td>
   </tr>
 </table>
@@ -69,27 +70,42 @@ Every screen is built once with **Compose Multiplatform** and shipped natively o
   </tr>
   <tr>
     <td width="28%" valign="middle">
-      <strong>Crypto Detail</strong><br/>
-      <sub>Encrypted position, 24h range & book pressure, Analysis tab with RSI, EMA, Bollinger & pivots</sub>
+      <strong>Crypto Detail &amp; Funding Rate</strong><br/>
+      <sub>Chart with B/S markers &amp; Avg Cost line, live Binance Futures Perpetual Funding Rate, 24h range, book pressure &amp; technicals</sub>
     </td>
-    <td width="36%" align="center"><img src="docs/screenshots/02_coin_detail_chart.png" width="240" alt="Crypto Detail Analysis and Pivots — Android"/></td>
+    <td width="36%" align="center"><img src="docs/screenshots/02_coin_detail_chart.png" width="240" alt="Crypto Detail with Funding Rate and Chart — Android"/></td>
     <td width="36%" align="center"><img src="docs/screenshots/ios/02_coin_detail_chart.png" width="240" alt="Crypto Detail Analysis and Pivots — iOS"/></td>
   </tr>
   <tr>
     <td width="28%" valign="middle">
-      <strong>Stock Detail</strong><br/>
-      <sub>Day & 52-week range gauges, exchange/session metrics, technical summary & encrypted position</sub>
+      <strong>Stock Detail &amp; Real Dividends</strong><br/>
+      <sub>Yahoo Finance real dividend history &amp; TTM yield, 1-tap dividend crediting, day/52W ranges, technicals &amp; position card</sub>
     </td>
-    <td width="36%" align="center"><img src="docs/screenshots/10_stock_detail.png" width="240" alt="Stock Detail Ranges, Technicals and Pivots — Android"/></td>
+    <td width="36%" align="center"><img src="docs/screenshots/10_stock_detail.png" width="240" alt="Stock Detail with Real Yahoo Finance Dividends — Android"/></td>
     <td width="36%" align="center"><img src="docs/screenshots/ios/10_stock_detail.png" width="240" alt="Stock Detail Ranges, Technicals and Pivots — iOS"/></td>
   </tr>
   <tr>
     <td width="28%" valign="middle">
-      <strong>Forex Detail</strong><br/>
-      <sub>Technical summary, support & resistance pivots, live cross-rates & crypto equivalents</sub>
+      <strong>Forex &amp; Metal Detail</strong><br/>
+      <sub>Technical summary, support &amp; resistance pivots, live cross-rates &amp; direct Gold/Silver portfolio trading</sub>
     </td>
     <td width="36%" align="center"><img src="docs/screenshots/09_currency_detail.png" width="240" alt="Forex Detail Technicals and Cross-Rates — Android"/></td>
     <td width="36%" align="center"><img src="docs/screenshots/ios/09_currency_detail.png" width="240" alt="Forex Detail Technicals and Cross-Rates — iOS"/></td>
+  </tr>
+</table>
+
+### ⚡ Pro Trading & Analytics (New)
+
+<table>
+  <tr>
+    <td align="center"><strong>Interactive Market Heatmap</strong></td>
+    <td align="center"><strong>Realistic VWAP Slippage &amp; OCO / Trailing Stop</strong></td>
+    <td align="center"><strong>DCA Time Machine (Real Candles)</strong></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/11_market_heatmap.png" width="240" alt="Interactive Live Market Heatmap"/></td>
+    <td align="center"><img src="docs/screenshots/12_pro_trade_orders.png" width="240" alt="Realistic VWAP Slippage and Pro Orders"/></td>
+    <td align="center"><img src="docs/screenshots/13_dca_backtest.png" width="240" alt="Real Historical DCA Backtest Time Machine"/></td>
   </tr>
 </table>
 
@@ -103,10 +119,10 @@ Every screen is built once with **Compose Multiplatform** and shipped natively o
   </tr>
   <tr>
     <td width="28%" valign="middle">
-      <strong>Encrypted Portfolio</strong><br/>
-      <sub>Crypto + BIST holdings with exact DCA cost, unrealized PnL and donut allocation</sub>
+      <strong>Portfolio Simulator &amp; Pro Analytics</strong><br/>
+      <sub>Multi-wallet simulator, Realistic Execution Mode, DCA Time Machine, Monthly League, 90D Correlation Matrix, FX vs. Asset Impact, Deep Journal &amp; PnL Share Card</sub>
     </td>
-    <td width="36%" align="center"><img src="docs/screenshots/05_portfolio_analytics.png" width="240" alt="Crypto and BIST Portfolio Analytics — Android"/></td>
+    <td width="36%" align="center"><img src="docs/screenshots/05_portfolio_analytics.png" width="240" alt="Portfolio Simulator and Pro Analytics — Android"/></td>
     <td width="36%" align="center"><img src="docs/screenshots/ios/05_portfolio_analytics.png" width="240" alt="Crypto and BIST Portfolio Analytics — iOS"/></td>
   </tr>
   <tr>
