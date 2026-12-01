@@ -33,7 +33,7 @@ Yalnızca kendi tercihinizle portföyünüzü buluta yedeklemek ve başka cihazl
 | Portföy yedeği (sanal cüzdanlar, nakit bakiyeleri, işlem defteri, günlük özetler, sanal limit emirleri) | Bulut yedekleme ve cihazlar arası senkronizasyon | Yedekleme yaptığınızda |
 
 - **Hizmet sağlayıcı:** Veriler, veri işleyen sıfatıyla **Google Firebase** tarafından işlenir. Profil ve portföy verileri **Cloud Firestore, `europe-west3` (Frankfurt)** bölgesinde saklanır. Giriş bilgileri, Google'ın küresel altyapısında çalışan **Firebase Authentication** tarafından yönetilir (bu altyapı AB ve Türkiye dışındaki sunucuları içerebilir; bu kapsamda yurt dışına veri aktarımı gerçekleşebilir). Google, kötüye kullanımı önlemek amacıyla giriş sırasında IP adresi gibi teknik bilgileri işleyebilir. Ayrıntılar: [Firebase Gizlilik ve Güvenlik](https://firebase.google.com/support/privacy).
-- **Güvenlik:** Tüm trafik aktarım sırasında HTTPS/TLS ile şifrelenir; Firestore Güvenlik Kuralları sayesinde kayıtlarınızı yalnızca kendi hesabınız okuyup yazabilir.
+- **Güvenlik:** Tüm trafik aktarım sırasında HTTPS/TLS ile şifrelenir; Firestore Güvenlik Kuralları sayesinde kayıtlarınızı yalnızca kendi hesabınız okuyup yazabilir (yayınladığınız lig kayıtlarını herkes okuyabilir ancak yalnızca siz değiştirebilirsiniz).
 - **Satış veya reklam yoktur:** Verileriniz asla satılmaz, kiralanmaz veya reklam amaçlı kullanılmaz. Kendi isteğinizle yayınladığınız anonim lig skoru dışında hiçbir veriniz başka kullanıcılara gösterilmez (bkz. bölüm 4).
 - **13 yaş altı:** Yaş kontrolünde kullanıcının 13 yaşından küçük olduğu anlaşılırsa hesap ve ilgili tüm bulut verileri anında silinir.
 
@@ -47,7 +47,7 @@ Aylık Lig isteğe bağlıdır ve ayrı bir sanal cüzdan kullanır. Veriler **y
 
 ### 5. Saklama Süresi
 - Hesap ve yedek verileri **yalnızca hesabınız açık olduğu sürece** saklanır.
-- Hesabınızı sildiğinizde profiliniz, kullanıcı adınız ve bulut yedekleriniz Cloud Firestore'dan anında silinir ve Firebase Authentication hesabınız kaldırılır. Google altyapısındaki yedek kopyalar Google'ın standart silme süreleri içinde temizlenir.
+- Hesabınızı sildiğinizde profiliniz, kullanıcı adınız, lig kayıtlarınız ve bulut yedekleriniz Cloud Firestore'dan anında silinir ve Firebase Authentication hesabınız kaldırılır. Google altyapısındaki yedek kopyalar Google'ın standart silme süreleri içinde temizlenir.
 - Cihazınızdaki yerel veriler, siz silene veya uygulamayı kaldırana kadar cihazınızda kalır.
 
 ### 6. Hesap ve Verileri Silme

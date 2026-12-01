@@ -33,7 +33,7 @@ Only if you voluntarily sign in with **Google**, **Apple** (iOS) or **Email & Pa
 | Portfolio backup (simulated wallets, cash balances, trade ledger, daily snapshots, virtual limit orders) | Cloud backup & cross-device sync | Yes, when you back up |
 
 - **Service providers:** Data is processed by **Google Firebase** as our processor. Profile and portfolio data are stored in **Cloud Firestore, `europe-west3` (Frankfurt)**. Sign-in credentials are handled by **Firebase Authentication**, which Google operates on its global infrastructure (this may include servers outside the EU/Turkey). To prevent abuse, Google may process technical data such as your IP address when you sign in. See [Firebase Privacy & Security](https://firebase.google.com/support/privacy).
-- **Security:** All traffic is encrypted in transit (HTTPS/TLS), and Firestore Security Rules ensure that only your own authenticated account can read or write your records.
+- **Security:** All traffic is encrypted in transit (HTTPS/TLS), and Firestore Security Rules ensure that only your own authenticated account can read or write your records (league entries you publish are readable by everyone but writable only by you).
 - **No sale, no advertising:** Your data is never sold, rented or used for advertising. Nothing is shown to other users, except the anonymous league score you choose to publish (see section 4).
 - **Under 13:** If the age check shows a user is under 13, the account and all related cloud data are deleted immediately.
 
@@ -47,7 +47,7 @@ The Monthly League is opt-in and uses a separate simulated wallet. Data is publi
 
 ### 5. Data Retention
 - Account and backup data are kept **only while your account exists**.
-- When you delete your account, your profile, username, and cloud backups are deleted immediately from Cloud Firestore, and your Firebase Authentication account is removed. Residual copies in Google's infrastructure backups are purged according to Google's standard deletion timelines.
+- When you delete your account, your profile, username, league entries and cloud backups are deleted immediately from Cloud Firestore, and your Firebase Authentication account is removed. Residual copies in Google's infrastructure backups are purged according to Google's standard deletion timelines.
 - Local data on your device is kept until you delete it or uninstall the app.
 
 ### 6. Account & Data Deletion
