@@ -30,7 +30,7 @@ We verify that the request comes from the account owner and complete the deletio
 - All of your Monthly League entries, for every month (anonymous handle, return, trade count, win rate)
 
 ### What is kept
-Nothing is kept on our servers. Residual copies in Google Firebase infrastructure backups are purged according to Google's standard deletion timelines. Data stored locally on your device stays there until you delete it in the app or uninstall the app.
+Nothing is kept on our servers. Residual copies in Google Firebase infrastructure backups are purged according to Google's standard deletion timelines. Data stored locally on your device stays there until you delete it in the app or uninstall the app. Real Portfolio data (exchange API keys, balances, imported trades) is only ever stored on your device and never reaches our servers; remove it in the Real Portfolio screen or by uninstalling the app.
 
 ---
 
@@ -57,7 +57,7 @@ Talebin hesap sahibinden geldiğini doğrular, silme işlemini en geç **30 gün
 - Tüm aylara ait Aylık Lig kayıtlarınız (anonim takma ad, getiri, işlem sayısı, başarı oranı)
 
 ### Saklanan veriler
-Sunucularımızda hiçbir veri saklanmaz. Google Firebase altyapı yedeklerindeki kalıntı kopyalar Google'ın standart silme süreleri içinde temizlenir. Cihazınızdaki yerel veriler, uygulama içinden silene veya uygulamayı kaldırana kadar cihazınızda kalır.
+Sunucularımızda hiçbir veri saklanmaz. Google Firebase altyapı yedeklerindeki kalıntı kopyalar Google'ın standart silme süreleri içinde temizlenir. Cihazınızdaki yerel veriler, uygulama içinden silene veya uygulamayı kaldırana kadar cihazınızda kalır. Gerçek Portföy verileri (borsa API anahtarları, bakiyeler, içe aktarılan işlemler) yalnızca cihazınızda saklanır ve sunucularımıza hiç ulaşmaz; Gerçek Portföy ekranından veya uygulamayı kaldırarak silebilirsiniz.
 
 ---
 
