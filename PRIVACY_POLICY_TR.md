@@ -21,9 +21,10 @@ Cüzdanlarınız, nakit bakiyeleriniz, işlem defteriniz, sanal limit emirlerini
 
 ### 3. İsteğe Bağlı Gerçek Portföy (yalnızca bu cihazda saklanır)
 Gerçek yatırımlarınızı simülasyonla karşılaştırmak için ekleyebilirsiniz. Bu özellik isteğe bağlıdır ve **yalnızca okuma** yapar: uygulama alım-satım, transfer veya para çekme yapamaz.
-- **Borsa bağlantıları (Binance, BtcTurk):** kendi oluşturduğunuz API anahtarını yapıştırırsınız. Anahtar cihazın güvenli anahtar deposunda şifreli saklanır ve yalnızca bakiye ile işlem geçmişinizi okumak için **doğrudan ilgili borsanın resmi API'sine** (`api.binance.com`, `api.btcturk.com`) gönderilen okuma isteklerini imzalamakta kullanılır. Binance için uygulama anahtarın izinlerini kontrol eder ve alım-satım veya para çekme izni olan anahtarları kabul etmez. BtcTurk anahtar izinlerini göstermediğinden orada lütfen yalnızca okuma yetkili anahtar oluşturun.
+- **Borsa bağlantıları (Binance, BtcTurk, OKX, Bybit, Kraken):** kendi oluşturduğunuz API anahtarını (OKX için ayrıca passphrase) yapıştırırsınız. Anahtar cihazın güvenli anahtar deposunda şifreli saklanır ve yalnızca bakiyenizi (Binance ve BtcTurk'te ayrıca işlem geçmişinizi) okumak için **doğrudan ilgili borsanın resmi API'sine** (`api.binance.com`, `api.btcturk.com`, `www.okx.com` veya `tr.okx.com`, `api.bybit.com` veya `api.bybit.tr`, `api.kraken.com`) gönderilen okuma isteklerini imzalamakta kullanılır. Uygulama alım-satım veya para çekme yapabilen anahtarları kabul etmez: Binance, OKX ve Bybit'te anahtarın izinlerini okur; Kraken'de iki zararsız kontrol isteği gönderir (asla gerçekleştirilmeyen bir emir *doğrulaması* ve var olmayan bir çekim adresi için ücret sorgusu; hiçbir işlem yapılmaz, para hareket etmez). BtcTurk anahtar izinlerini göstermediğinden orada lütfen yalnızca okuma yetkili anahtar oluşturun.
+- **İzlenen adresler (Bitcoin, Ethereum):** bakiyesini görmek için herkese açık bir alma adresi yapıştırabilirsiniz. Özel anahtar veya kurtarma kelimeleri asla istenmez. Adres cihazda şifreli saklanır ve yalnızca bakiyesini okumak için herkese açık blokzincir hizmetlerine gönderilir: Bitcoin için `mempool.space` (yedek `blockstream.info`), Ethereum için herkese açık Ethereum düğümleri `ethereum-rpc.publicnode.com` (yedek `eth.drpc.org`; ETH ile birlikte USDT, USDC, DAI ve WBTC). Her web sitesinde olduğu gibi bu hizmetler sorgulanan adresi ve IP adresinizi görebilir.
 - **CSV içe aktarma ve elle girişler:** içe aktardığınız veya yazdığınız işlem kayıtları.
-- **Nerede saklanır:** bakiyeler, işlemler ve anahtarlar şifreli yerel veritabanında/anahtar deposunda kalır. **Coin Moino sunucularına asla gönderilmez ve bulut yedeğine dahil edilmez.**
+- **Nerede saklanır:** bakiyeler, işlemler, anahtarlar ve izlenen adresler şifreli yerel veritabanında/anahtar deposunda kalır. **Coin Moino sunucularına asla gönderilmez ve bulut yedeğine dahil edilmez.**
 - **Silme:** Gerçek Portföy ekranında hesabı kaldırdığınızda anahtarı ve kayıtları silinir; uygulamayı kaldırmak her şeyi siler.
 - Bu varlıkları değerlemek ve reel (enflasyondan arındırılmış) getiriyi hesaplamak için uygulama halka açık fiyatları okur (bkz. bölüm 9). Bu isteklerle kişisel veri gönderilmez.
 
@@ -41,6 +42,7 @@ Yalnızca kendi tercihinizle portföyünüzü buluta yedeklemek ve başka cihazl
 | Ad ve e-posta adresi (Apple ile giriş, yalnızca iOS) | İlk girişte Apple tarafından iletilir; Apple'ın "E-postamı Gizle" yönlendirme adresini seçebilirsiniz | Yalnızca Apple ile girişte |
 | Portföy yedeği (sanal cüzdanlar, nakit bakiyeleri, işlem defteri, günlük özetler, sanal limit emirleri) | Bulut yedekleme ve cihazlar arası senkronizasyon | Yedekleme yaptığınızda |
 
+- **Cihazlarınız arasında canlı senkron:** giriş yaptıysanız ve uygulama açıksa, uygulama yedeğin son değişiklik zamanını yaklaşık 90 saniyede bir ve uygulamaya her döndüğünüzde kontrol eder; başka bir cihazınız değiştirdiyse yeni sürümü indirir. İki cihaz farklı verileri değiştirdiyse hiçbir şeyin üzerine yazılmaz: senkron durur ve hangi sürümü tutacağınızı siz seçersiniz. Bunun için arka planda hiçbir şey çalışmaz.
 - **Hizmet sağlayıcı:** Veriler, veri işleyen sıfatıyla **Google Firebase** tarafından işlenir. Profil ve portföy verileri **Cloud Firestore, `europe-west3` (Frankfurt)** bölgesinde saklanır. Giriş bilgileri, Google'ın küresel altyapısında çalışan **Firebase Authentication** tarafından yönetilir (bu altyapı AB ve Türkiye dışındaki sunucuları içerebilir; bu kapsamda yurt dışına veri aktarımı gerçekleşebilir). Google, kötüye kullanımı önlemek amacıyla giriş sırasında IP adresi gibi teknik bilgileri işleyebilir. Ayrıntılar: [Firebase Gizlilik ve Güvenlik](https://firebase.google.com/support/privacy).
 - **Güvenlik:** Tüm trafik aktarım sırasında HTTPS/TLS ile şifrelenir; Firestore Güvenlik Kuralları sayesinde kayıtlarınızı yalnızca kendi hesabınız okuyup yazabilir (yayınladığınız lig kayıtlarını herkes okuyabilir ancak yalnızca siz değiştirebilirsiniz).
 - **Satış veya reklam yoktur:** Verileriniz asla satılmaz, kiralanmaz veya reklam amaçlı kullanılmaz. Kendi isteğinizle yayınladığınız anonim lig skoru dışında hiçbir veriniz başka kullanıcılara gösterilmez (bkz. bölüm 5).
@@ -69,12 +71,12 @@ Hesabınızı ve tüm lig kayıtlarınız dahil ilgili bütün bulut verileriniz
 
 ### 9. Piyasa Veri Sağlayıcıları ve Ağ Güvenliği
 Uygulama halka açık piyasa verilerini doğrudan aşağıdaki sağlayıcılardan alır. Bu sağlayıcılara kişisel veri gönderilmez (bölüm 3'te anlatılan, kendi kurduğunuz okuma amaçlı borsa istekleri hariç); her internet isteğinde olduğu gibi IP adresinizi görebilirler.
-- **Binance** (spot fiyatlar, grafikler, emir defteri; vadeli işlem fonlama oranı) ve **Yahoo Finance** (hisse fiyatları, grafikler, temettüler)
+- **Binance** (spot fiyatlar, grafikler, emir defteri; vadeli işlem fonlama oranı ve açık pozisyon) ve **Yahoo Finance** (hisse fiyatları, grafikler, temettüler, F/K ve PD/DD gibi değerleme verileri; değerleme verileri için Yahoo bir oturum çerezi verir, uygulama bunu yalnızca bellekte tutar ve kapanınca siler)
 - **Frankfurter (ECB)** ve **Open ExchangeRate-API** (döviz kurları)
-- **alternative.me** (Kripto Korku & Açgözlülük Endeksi)
+- **alternative.me** (Kripto Korku & Açgözlülük Endeksi ve geçmişi)
 - **TEFAS** (`www.tefas.gov.tr`, yatırım fonu fiyatları) ve **BtcTurk** halka açık fiyatları (Türkiye fiyat farkı)
 - **GitHub** (`raw.githubusercontent.com`, bu depoda yayımlanan aylık TÜFE veri dosyası) ve reel getiri analizi için **Yahoo Finance** günlük dolar/TL ve altın kapanışları
-- Yalnızca Gerçek Portföy'de bağlarsanız: kendi okuma yetkili anahtarınızla **Binance** ve **BtcTurk** hesap API'leri (bkz. bölüm 3)
+- Yalnızca Gerçek Portföy'de bağlarsanız: kendi okuma yetkili anahtarınızla **Binance, BtcTurk, OKX, Bybit** ve **Kraken** hesap API'leri ile izlediğiniz adresler için herkese açık blokzincir hizmetleri (bkz. bölüm 3)
 - **CoinCap, jsDelivr, Binance statik dosyaları, Financial Modeling Prep, Parqet** ve **flagcdn** üzerinden logo ve bayrak görselleri
 
 Tüm bağlantılar HTTPS kullanır; Binance spot, Yahoo Finance, Frankfurter ve Open ExchangeRate-API bağlantılarında ayrıca SPKI SHA-256 sertifika sabitleme uygulanır.
